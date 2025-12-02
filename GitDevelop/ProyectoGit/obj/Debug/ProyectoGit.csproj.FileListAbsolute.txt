@@ -1,0 +1,12 @@
+C:\Users\zamud\Downloads\ProyectoGit\ProyectoGit\obj\Debug\ProyectoGit.csprojResolveAssemblyReference.cache
+C:\Users\zamud\Downloads\ProyectoGit\ProyectoGit\obj\Debug\ProyectoGit.MainForm.resources
+C:\Users\zamud\Downloads\ProyectoGit\ProyectoGit\obj\Debug\ProyectoGit.csproj.GenerateResource.Cache
+C:\Users\zamud\Downloads\ProyectoGit\ProyectoGit\bin\Debug\ProyectoGit.exe
+C:\Users\zamud\Downloads\ProyectoGit\ProyectoGit\bin\Debug\ProyectoGit.pdb
+C:\Users\zamud\Downloads\ProyectoGit\ProyectoGit\obj\Debug\ProyectoGit.exe
+C:\Users\zamud\Downloads\ProyectoGit\ProyectoGit\obj\Debug\ProyectoGit.pdb
+C:\Users\zamud\Downloads\ProyectoGit\ProyectoGit\obj\Debug\ProyectoGit.MenuForm.resources
+C:\Users\zamud\Downloads\ProyectoGit\ProyectoGit\obj\Debug\ProyectoGit.DatosAlumnoForm.resources
+C:\Users\zamud\Downloads\ProyectoGit\ProyectoGit\obj\Debug\programa_22.MainForm.resources
+C:\Users\zamud\Downloads\ProyectoGit\ProyectoGit\obj\Debug\ProyectoGit.PromediosForm.resources
+C:\Users\zamud\Downloads\ProyectoGit\ProyectoGit\obj\Debug\ProyectoGit.AleatoriosForm.resources
